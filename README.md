@@ -45,7 +45,38 @@ Pel que fa a l'autoria, considero que existeix una diferència entre crear una i
 
 ## Cas 2. Meshy AI: del llenguatge i la imatge al model tridimensional
 
+Meshy AI és un programari d'intel·ligència artificial generativa, la primera versió del qual es va presentar l'octubre de 2023 (Hu, 2023). Permet crear models tridimensionals a partir d'imatges o descripcions textuals. He escollit aquest cas d'hibridació perquè m'interessa la possibilitat de generar figures personalitzades per imprimir en 3D sense necessitat de modelar-les manualment ni de tenir coneixements avançats de modelatge tridimensional. 
+
+A partir d'una imatge bidimensional, Meshy AI interpreta les formes i les profunditats per generar els volums del model tridimensional. En el cas de les parts que no són visibles a la imatge original, la intel·ligència artificial genera automàticament una geometria que intenta mantenir la coherència amb la resta del model. Per tant, el resultat no és una reproducció exacta de la imatge, sinó una interpretació tridimensional. 
+
+En un programa de modelatge tradicional com Blender, la imatge serveix com a referència visual i l'usuari té un control directe sobre la geometria que crea, tot i que el resultat depèn dels seus coneixements i habilitats. En canvi, amb Meshy AI, l'usuari delega gran part d'aquest procés a la intel·ligència artificial. La imatge deixa de ser una simple referència visual i es converteix en la informació a partir de la qual es genera automàticament la geometria tridimensional. Aquesta diferència es pot relacionar amb el concepte d'automatització de Manovich, que afirma que “En lugar de controlar cada detalle, el usuario especifica unos parámetros y unos controles y se limita a activar la herramienta” (Manovich, 2013, apartat “Adentrémonos en el Photoshop”). En el cas de Meshy AI, la hibridació es produeix quan la informació visual d'una imatge bidimensional es transforma automàticament en geometria tridimensional, integrant les funcionalitats de dos mitjans diferents. 
+
+Per comprovar el funcionament de Meshy AI, he utilitzat una imatge d'una figura de Finn, Jake i BMO, personatges de la sèrie Hora d'aventures. El programari ha generat un model tridimensional en aproximadament un minut, amb un resultat força satisfactori i una bona fidelitat respecte a la imatge original. Tanmateix, la part posterior de la figura és una interpretació de la intel·ligència artificial, ja que només li he proporcionat una referència frontal. Finalment, no he pogut comprovar si el model és apte per a la impressió 3D, perquè la seva descàrrega requeria una subscripció de pagament. 
+
+<p align="center">
+  <img src="meshy_configuracio.png.png" width="300" alt="Configuració inicial de Meshy AI">
+  <img src="meshy_resultat.png.png" width="300" alt="Vista frontal del model generat">
+  <img src="meshy_posterior.png" width="300" alt="Vista posterior del model generat">
+</p>
+
+<p align="center">
+  <em>Procés de generació del model tridimensional
+  amb Meshy AI. Captures pròpies (2026).</em>
+</p>
+
+Des del meu punt de vista, Meshy AI és una arma de doble fil. D'una banda, facilita l'accés al modelatge tridimensional a persones que no disposen dels coneixements ni de les habilitats necessàries per crear els seus propis models. D'altra banda, aquesta facilitat implica delegar gran part del procés creatiu i tècnic a la intel·ligència artificial. A més, l'accés a determinades funcionalitats, com la descàrrega del model en el meu cas, està condicionat al pagament d'una subscripció. Considero que, en aquest cas concret, els recursos econòmics poden suplir la manca de talent o d'habilitats tècniques. 
+
+Pel que fa a l'autoria, no considero que una persona que genera un model mitjançant Meshy AI pugui considerar-se la creadora de la figura, ja que ha delegat el procés de modelatge a la intel·ligència artificial. Si posteriorment imprimeix i pinta la figura, la seva intervenció aporta un valor creatiu al resultat final. Tanmateix, des del meu punt de vista, aquesta persona actuaria més com a col·laboradora de l'obra final que no pas com a creadora del model tridimensional. 
+
+
 ## Conclusions
+
+L'anàlisi de HueForge i Meshy AI permet observar com la hibridació de mitjans i l'automatització del programari transformen els processos creatius i el paper de l'usuari. Tot i compartir l'àmbit de la impressió 3D, ambdues eines ofereixen possibilitats diferents i requereixen graus d'intervenció humana també diferents.
+
+Des del meu punt de vista, aquesta evolució presenta una contradicció. D'una banda, facilita l'accés a la creació a persones que no disposen de coneixements especialitzats. D'altra banda, pot afavorir situacions que considero properes a l'intrusisme professional, en què l'ús d'una eina substitueix els coneixements i les habilitats propis d'una disciplina. Tanmateix, aquesta democratització també permet que més persones materialitzin les seves idees, independentment de la qualitat dels resultats. En última instància, és l'espectador qui, segons el seu criteri, valora el resultat.
+
+Finalment, considero que, per valorar una obra de manera justa, el criteri principal hauria de ser la qualitat del resultat final, independentment de les eines utilitzades per crear-la. Podríem comparar-ho amb un moble artesanal i un de prefabricat d'IKEA. El segon pot ser més econòmic i fins i tot més atractiu visualment, però no necessàriament ofereix la mateixa qualitat o durabilitat. De la mateixa manera, les eines digitals poden facilitar l'obtenció de resultats atractius sense requerir grans coneixements tècnics, però això no garanteix que la qualitat sigui equivalent a la d'un treball elaborat per un professional. 
+
 
 ## Bibliografia i webgrafia
 
