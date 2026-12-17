@@ -60,8 +60,9 @@ Per comprovar el funcionament de Meshy AI, he utilitzat una imatge d'una figura 
 </p>
 
 <p align="center">
-  <em>Procés de generació del model tridimensional
-  amb Meshy AI. Captures pròpies (2026).</em>
+  <em>Procés de generació del model tridimensional amb Meshy AI.
+  Captures pròpies (2026). Imatge de referència publicada
+  per JackRyuModels3D (s. d.) a Etsy.</em>
 </p>
 
 Des del meu punt de vista, Meshy AI és una arma de doble fil. D'una banda, facilita l'accés al modelatge tridimensional a persones que no disposen dels coneixements ni de les habilitats necessàries per crear els seus propis models. D'altra banda, aquesta facilitat implica delegar gran part del procés creatiu i tècnic a la intel·ligència artificial. A més, l'accés a determinades funcionalitats, com la descàrrega del model en el meu cas, està condicionat al pagament d'una subscripció. Considero que, en aquest cas concret, els recursos econòmics poden suplir la manca de talent o d'habilitats tècniques. 
@@ -80,6 +81,37 @@ Finalment, considero que, per valorar una obra de manera justa, el criteri princ
 
 ## Bibliografia i webgrafia
 
+- CajunMeemaw. (2026, 30 de març). *Sakura Landscape Hueforge* [Model tridimensional]. MakerWorld.
+  https://makerworld.com/es/models/2593513-sakura-landscape-hueforge
+
+- Horn & Rhode. (2023a, 16 de juny). *HueForge is available for Purchase*. HueForge Devlog.
+  https://devlog.thehueforge.com/p/hueforge-is-available-for-purchase
+
+- Horn & Rhode. (2023b, 29 d'agost). *What is HueForge?*. HueForge.
+  https://shop.thehueforge.com/blogs/news/what-is-hueforge
+
+- Hu, E. Y. (2023, 19 d'octubre). *Meshy-1: Generate 3D Models with AI in Just a Minute*. Meshy.
+  https://www.meshy.ai/blog/meshy-1-generate-3d-models-with-ai-in-just-a-minute
+
+- JackRyuModels3D. (s. d.). *Adventure Time Finn Jake STL Figure | Cartoon 3D Printable Statue (Digital Download)* [Imatge del model tridimensional]. Etsy.
+  https://www.etsy.com/de-en/listing/4537544978/adventure-time-finn-jake-stl-figure
+
+- Manovich, L. (2013). *El software toma el mando* (Y. Garcia Porres, trad.). Editorial UOC.
+
 ## Ús de la intel·ligència artificial
 
+Durant l'elaboració d'aquesta PAC he utilitzat ChatGPT (OpenAI) com a eina de suport per a la selecció dels casos d'hibridació, l'organització del treball, la cerca de fonts i la revisió lingüística dels textos.
+
+Les opinions personals i les reflexions crítiques parteixen del meu propi criteri i de l'experimentació realitzada.
+
+També he utilitzat Meshy AI per generar un model tridimensional a partir d'una imatge de referència, com a part de l'experimentació pràctica del segon cas d'hibridació.
+
 ## Llicència
+
+[![CC BY-SA 4.0](https://licensebuttons.net/l/by-sa/4.0/88x31.png)](https://creativecommons.org/licenses/by-sa/4.0/deed.ca)
+
+© 2026 Felipe Mora.
+
+Els continguts originals d'aquest treball es distribueixen sota la llicència [Creative Commons Reconeixement-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.ca).
+
+Les imatges, els models tridimensionals i altres materials de tercers queden exclosos d'aquesta llicència i estan subjectes als seus drets i condicions d'ús originals.
